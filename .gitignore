@@ -1,0 +1,16 @@
+# Original source materials — not needed for the deployed site.
+# The web-optimized versions live in assets/img and assets/docs.
+HOME PAGE/
+Course Subject/
+ACTIVITIES/
+REFLECTION/
+About the Author/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.tmp
+
+# Build tooling (project has no build step; this is for safety)
+node_modules/
+package-lock.json
