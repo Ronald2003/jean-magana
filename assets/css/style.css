@@ -1324,6 +1324,22 @@ main { position: relative; z-index: 1; display: block; }
 }
 .pdf-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
 
+/* live embeds inside detail media (pdf, web app, video) */
+.act__media--frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+.act__media--frame { aspect-ratio: 16 / 10; }
+.act__media--app iframe { background: #fff; }
+.act__media--video iframe { background: #111; }
+@media (max-width: 820px) {
+  .act__media--frame { aspect-ratio: 4 / 3; }
+}
+
 /* ---------- 14b. Activity index (row list) ---------- */
 .act-list { border-bottom: 1px solid var(--gold-line-soft); }
 .act-row {
