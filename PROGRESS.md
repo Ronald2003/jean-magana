@@ -30,15 +30,22 @@
 - [x] Lightbox verified on detail pages (opens, Escape closes, arrows navigate)
 - [x] PDF preview verified on `activity-5.html` (iframe loads `assets/docs/activity-5-deck.pdf#view=FitH`)
 - [x] Temporary `og-source.html` deleted
+- [x] **Live previews inside the pages** (no leaving the portfolio):
+  - Activity 5 — PDF deck embedded and visible in the page (browser PDF viewer), download link kept
+  - Activity 6 — Kitchen Hygiene Lab app embedded as a live iframe
+  - Activity 13 — advocacy campaign video (`GROUP 2_MENTAL HEALTH.mp4` on Google Drive) plays inline via Drive preview player
+  - Activity 4 — second source photo added (HEIC → webp) so all photos show; index pill updated to "2 photos"
+- [x] Photo-count pills now match the real number of photos per activity (verified 1, 2, 3 against galleries)
+- [x] Embeds verified: PDF + app + video all load in iframes; no mobile overflow at 390px; no console/page errors
 
 ## In progress
-- (none — build complete)
+- (none — build complete; live-preview round done)
 
 ## Next steps
-- [ ] User review of the site (open `index.html` locally or via the preview server)
+- [ ] User review of the site (open `index.html` locally or via the preview server at http://127.0.0.1:5000)
 - [ ] Push to GitHub and create the repository
 - [ ] Deploy to Vercel (static site, no build step)
-- [ ] Final live check after deploy (fonts, PDF, OG image)
+- [ ] Final live check after deploy (fonts, PDF, app, video, OG image)
 
 ## Notes
 - Activity 11 is "to be followed" — omitted; numbering stays 1–10, 12, 13. Structure is data-driven in `imgtools/gen-activities.js`, so it can be added in one line when it exists.
