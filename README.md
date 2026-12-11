@@ -14,7 +14,7 @@ Built as a static site (no framework, no build step): HTML, CSS and vanilla JS, 
 | — detail pages | `activity-1.html` … `activity-13.html` | Story + photos + lightbox + next/prev |
 | Reflection | `reflection.html` | The reflection essay |
 | About the Author | `about.html` | Profile, tools, goals |
-| Lesson plan | `lesson-plan.html` | Full Activity 3 document (print-friendly) |
+| Lesson plan | `activity-3.html` | Activity 3 embeds the full lesson-plan PDF inline |
 
 ## Highlights
 

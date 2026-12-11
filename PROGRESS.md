@@ -10,7 +10,7 @@
 - [x] SVG art: lace, sampaguita, arch-lines, noise, favicon (`assets/art/`)
 - [x] Design system + components + responsive/print/reduced-motion in `assets/css/style.css`
 - [x] Interactions in `assets/js/main.js` (mobile nav, reveal, filters, hash-open, lightbox, lazy PDF, year)
-- [x] All pages built: `index.html`, `course.html`, `activities.html`, `reflection.html`, `about.html`, `lesson-plan.html`
+- [x] All pages built: `index.html`, `course.html`, `activities.html`, `reflection.html`, `about.html`
 - [x] Activity row-list layout (matches requested screenshot):
   - number, thumbnail, photo-count pill, title, subtitle, 2-line excerpt with "…", "OPEN >" link
   - each row links to its own detail page with full description + all photos
@@ -21,7 +21,7 @@
 - [x] `assets/img/og.jpg` (1200×630) for social sharing
 - [x] Index page links now point to detail pages (`activity-2.html`, `activity-10.html`, `activity-8.html`) instead of hash anchors
 - [x] Lesson-plan encoding fixed (—, ←, →, “”, ·, © render correctly; file saved UTF-8)
-- [x] Table overflow handled: `.table-scroll` wrappers + swipe hints on `lesson-plan.html`
+- [x] Table overflow handled: `.table-scroll` wrappers + swipe hints on `lesson-plan.html` (page later replaced by the PDF embed)
 - [x] A11y pass: one h1 per page, no heading jumps, footer `<h4>`→`<h2>`, gallery buttons labelled, skip link, `:focus-visible`, `lang` set, filter buttons `aria-pressed`, activity rows close on Escape
 - [x] Colour contrast fixed: `--ink-55` and `--gold-deep` darkened, statement accent lightened for use on dark band
 - [x] Responsive pass: no horizontal overflow at 1440/1024/820/768/390/320 (only intended scrollable tables)
@@ -37,6 +37,7 @@
   - Activity 4 — second source photo added (HEIC → webp) so all photos show; index pill updated to "2 photos"
 - [x] Photo-count pills now match the real number of photos per activity (verified 1, 2, 3 against galleries)
 - [x] Embeds verified: PDF + app + video all load in iframes; no mobile overflow at 390px; no console/page errors
+- [x] **Activity 3 now embeds the real lesson-plan PDF** (`assets/docs/activity-3-lesson-plan.pdf`, 222 KB, from Jean's own conversion) in the same full-width framed card style as Activity 5 — replacing the hand-built `lesson-plan.html` page and the fake document mock. `lesson-plan.html` removed, dead CSS cleared, index pill now "pdf plan".
 
 ## In progress
 - (none — build complete; live-preview round done)

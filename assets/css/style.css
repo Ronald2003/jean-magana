@@ -905,6 +905,23 @@ main { position: relative; z-index: 1; display: block; }
 }
 .fact-list dd { margin: 0; font-size: 0.98rem; }
 
+/* compact horizontal facts strip above full-width embeds */
+.fact-card--row {
+  margin-top: clamp(22px, 3vw, 30px);
+  padding: clamp(16px, 2.2vw, 22px) clamp(18px, 2.4vw, 26px);
+}
+.fact-card--row .fact-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(20px, 3vw, 36px);
+}
+.fact-card--row .fact-list div {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3px;
+  padding: 8px 0;
+}
+.fact-card--row .fact-list dt { padding-top: 0; }
+.fact-card--row .fact-list dd { font-size: 0.94rem; line-height: 1.5; }
+
 /* ---------- 13. Value / feature tiles ---------- */
 .tile-grid {
   display: grid;
@@ -1865,72 +1882,6 @@ main { position: relative; z-index: 1; display: block; }
   color: rgba(248, 241, 228, 0.8);
 }
 
-/* ---------- 20. Lesson plan document ---------- */
-.doc-head {
-  padding-block: 32px 24px;
-  border-bottom: 1px solid var(--gold-line);
-}
-.doc-head .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
-.doc {
-  max-width: 820px;
-  margin-inline: auto;
-  padding-block: clamp(40px, 5vw, 64px);
-}
-.doc h1 { font-size: clamp(1.9rem, 4vw, 2.9rem); margin-bottom: 8px; }
-.doc h2 {
-  font-size: 1rem;
-  letter-spacing: 0.16em;
-  margin: 2.2em 0 0.9em;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--gold-line-soft);
-  color: var(--crimson);
-}
-.doc h3 { font-size: 0.94rem; letter-spacing: 0.08em; margin: 1.5em 0 0.5em; }
-.doc p, .doc li { font-size: 0.96rem; line-height: 1.75; }
-.doc ul, .doc ol { padding-left: 1.2em; }
-.doc li { margin-bottom: 0.5em; }
-.doc table { width: 100%; border-collapse: collapse; margin: 1em 0 1.6em; font-size: 0.9rem; }
-.table-scroll { overflow-x: auto; margin: 1em 0 1.6em; }
-.table-scroll table { min-width: 600px; margin: 0; }
-.table-hint { display: none; }
-@media (max-width: 760px) {
-  .table-hint {
-    display: block;
-    font-family: "Oswald", sans-serif;
-    font-size: 0.62rem;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--gold-deep);
-    margin: 0 0 6px;
-  }
-}
-.doc th, .doc td { border: 1px solid var(--gold-line-soft); padding: 10px 12px; text-align: left; vertical-align: top; }
-.doc th {
-  background: var(--sand);
-  font-family: "Oswald", sans-serif;
-  font-size: 0.68rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  font-weight: 500;
-}
-.doc__meta {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0;
-  margin: 26px 0 10px;
-  border-block: 1px solid var(--gold-line-soft);
-}
-.doc__meta div {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 12px 16px;
-  border-left: 1px solid var(--gold-line-soft);
-  font-size: 0.9rem;
-}
-.doc__meta div:first-child { border-left: 0; padding-left: 0; }
-.doc__meta span:first-child { font-family: "Oswald", sans-serif; font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-deep); }
-
 /* ---------- 21. Motion ---------- */
 .js .reveal {
   opacity: 0;
@@ -2122,10 +2073,6 @@ body { animation: pageIn 0.45s var(--ease) both; }
 /* ---------- 24. Print ---------- */
 @media print {
   .nav, .lightbox, .act__chev, .filters, .closing, .footer__links, .footer__social { display: none !important; }
-  .table-scroll { overflow: visible; }
-  .table-scroll table { min-width: 0; }
-  .doc h2, .doc h3 { break-after: avoid; }
-  .doc table, .doc ul, .doc ol { break-inside: avoid; }
   body { background: #fff; font-size: 11pt; }
   body::before { display: none; }
   .hero, .page-head { min-height: 0; padding-block: 0 18pt; }
