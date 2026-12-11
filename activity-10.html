@@ -64,14 +64,37 @@
 
           </article>
           <div class="detail-media">
-                <div class="gallery" aria-label="Activity photos">
-                  <button class="gallery__item gallery__item--full" type="button" data-full="assets/img/a10-worldcafe-1.webp" data-gallery="a10" aria-label="Students seated in a circle with printed readings during the World Café.">
-                    <img src="assets/img/a10-worldcafe-1.webp" width="1600" height="1200" loading="lazy" alt="">
+                <div class="photo-slider" data-slider tabindex="0" data-single="false" aria-roledescription="carousel" aria-label="Activity photos">
+                <div class="photo-slider__stage">
+                  <button class="photo-slider__slide is-active" type="button" data-full="assets/img/a10-worldcafe-1.webp" data-gallery="a10" data-alt="Students seated in a circle with printed readings during the World Café." aria-label="Students seated in a circle with printed readings during the World Café. (click to zoom)">
+                    <img src="assets/img/a10-worldcafe-1.webp" width="1600" height="1200" alt="" loading="eager">
                   </button>
-                  <button class="gallery__item gallery__item--full" type="button" data-full="assets/img/a10-worldcafe-2.webp" data-gallery="a10" aria-label="Another group discussing during the World Café activity.">
-                    <img src="assets/img/a10-worldcafe-2.webp" width="1600" height="1200" loading="lazy" alt="">
+                  <button class="photo-slider__slide" type="button" data-full="assets/img/a10-worldcafe-2.webp" data-gallery="a10" data-alt="Another group discussing during the World Café activity." aria-label="Another group discussing during the World Café activity. (click to zoom)">
+                    <img src="assets/img/a10-worldcafe-2.webp" width="1600" height="1200" alt="" loading="lazy">
+                  </button>
+                  <button class="photo-slider__arrow photo-slider__arrow--prev" type="button" aria-label="Previous photo">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                  </button>
+                  <button class="photo-slider__arrow photo-slider__arrow--next" type="button" aria-label="Next photo">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
                   </button>
                 </div>
+                <div class="photo-slider__meta">
+                  <span class="photo-slider__counter" aria-live="polite">1 / 2</span>
+                  <div class="photo-slider__dots" role="tablist" aria-label="Choose photo">
+                  <button class="photo-slider__dot is-active" type="button" role="tab" aria-selected="true" aria-label="Show photo 1 of 2"></button>
+                  <button class="photo-slider__dot" type="button" role="tab" aria-selected="false" aria-label="Show photo 2 of 2"></button>
+                  </div>
+                </div>
+                <div class="photo-slider__thumbs">
+                  <button class="photo-slider__thumb is-active" type="button" aria-label="Select photo 1">
+                    <img src="assets/img/a10-worldcafe-1.webp" alt="" loading="lazy">
+                  </button>
+                  <button class="photo-slider__thumb" type="button" aria-label="Select photo 2">
+                    <img src="assets/img/a10-worldcafe-2.webp" alt="" loading="lazy">
+                  </button>
+                </div>
+              </div>
           </div>
         </div>
         <nav class="act-pager" aria-label="Activity navigation">

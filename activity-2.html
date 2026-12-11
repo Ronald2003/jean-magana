@@ -64,17 +64,44 @@
 
           </article>
           <div class="detail-media">
-                <div class="gallery" aria-label="Activity photos">
-                  <button class="gallery__item gallery__item--full" type="button" data-full="assets/img/a2-teachable-machine.webp" data-gallery="a2" aria-label="Teachable Machine training a water bottle class with webcam samples.">
-                    <img src="assets/img/a2-teachable-machine.webp" width="1600" height="765" loading="lazy" alt="">
+                <div class="photo-slider" data-slider tabindex="0" data-single="false" aria-roledescription="carousel" aria-label="Activity photos">
+                <div class="photo-slider__stage">
+                  <button class="photo-slider__slide is-active" type="button" data-full="assets/img/a2-teachable-machine.webp" data-gallery="a2" data-alt="Teachable Machine training a water bottle class with webcam samples." aria-label="Teachable Machine training a water bottle class with webcam samples. (click to zoom)">
+                    <img src="assets/img/a2-teachable-machine.webp" width="1600" height="765" alt="" loading="eager">
                   </button>
-                  <button class="gallery__item" type="button" data-full="assets/img/a2-water-bottle.webp" data-gallery="a2" aria-label="Water bottle class with 26 image samples trained in Teachable Machine.">
-                    <img src="assets/img/a2-water-bottle.webp" width="1600" height="765" loading="lazy" alt="">
+                  <button class="photo-slider__slide" type="button" data-full="assets/img/a2-water-bottle.webp" data-gallery="a2" data-alt="Water bottle class with 26 image samples trained in Teachable Machine." aria-label="Water bottle class with 26 image samples trained in Teachable Machine. (click to zoom)">
+                    <img src="assets/img/a2-water-bottle.webp" width="1600" height="765" alt="" loading="lazy">
                   </button>
-                  <button class="gallery__item" type="button" data-full="assets/img/a2-lotion.webp" data-gallery="a2" aria-label="Model trained on water bottle and lotion classes, with the output showing lotion at 100 percent.">
-                    <img src="assets/img/a2-lotion.webp" width="1600" height="765" loading="lazy" alt="">
+                  <button class="photo-slider__slide" type="button" data-full="assets/img/a2-lotion.webp" data-gallery="a2" data-alt="Model trained on water bottle and lotion classes, with the output showing lotion at 100 percent." aria-label="Model trained on water bottle and lotion classes, with the output showing lotion at 100 percent. (click to zoom)">
+                    <img src="assets/img/a2-lotion.webp" width="1600" height="765" alt="" loading="lazy">
+                  </button>
+                  <button class="photo-slider__arrow photo-slider__arrow--prev" type="button" aria-label="Previous photo">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                  </button>
+                  <button class="photo-slider__arrow photo-slider__arrow--next" type="button" aria-label="Next photo">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
                   </button>
                 </div>
+                <div class="photo-slider__meta">
+                  <span class="photo-slider__counter" aria-live="polite">1 / 3</span>
+                  <div class="photo-slider__dots" role="tablist" aria-label="Choose photo">
+                  <button class="photo-slider__dot is-active" type="button" role="tab" aria-selected="true" aria-label="Show photo 1 of 3"></button>
+                  <button class="photo-slider__dot" type="button" role="tab" aria-selected="false" aria-label="Show photo 2 of 3"></button>
+                  <button class="photo-slider__dot" type="button" role="tab" aria-selected="false" aria-label="Show photo 3 of 3"></button>
+                  </div>
+                </div>
+                <div class="photo-slider__thumbs">
+                  <button class="photo-slider__thumb is-active" type="button" aria-label="Select photo 1">
+                    <img src="assets/img/a2-teachable-machine.webp" alt="" loading="lazy">
+                  </button>
+                  <button class="photo-slider__thumb" type="button" aria-label="Select photo 2">
+                    <img src="assets/img/a2-water-bottle.webp" alt="" loading="lazy">
+                  </button>
+                  <button class="photo-slider__thumb" type="button" aria-label="Select photo 3">
+                    <img src="assets/img/a2-lotion.webp" alt="" loading="lazy">
+                  </button>
+                </div>
+              </div>
           </div>
         </div>
         <nav class="act-pager" aria-label="Activity navigation">

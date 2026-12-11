@@ -64,11 +64,30 @@
 
           </article>
           <div class="detail-media">
-                <div class="gallery gallery--single" aria-label="Activity photos">
-                  <button class="gallery__item gallery__item--tall" type="button" data-full="assets/img/a12-unit7.webp" data-gallery="a12" aria-label="Screenshot of the Unit 7 quiz on digital citizenship, showing a score of 6 of 7.">
-                    <img src="assets/img/a12-unit7.webp" width="979" height="2232" loading="lazy" alt="">
+                <div class="photo-slider" data-slider tabindex="0" data-single="true" aria-roledescription="carousel" aria-label="Activity photos">
+                <div class="photo-slider__stage">
+                  <button class="photo-slider__slide is-active" type="button" data-full="assets/img/a12-unit7.webp" data-gallery="a12" data-alt="Screenshot of the Unit 7 quiz on digital citizenship, showing a score of 6 of 7." aria-label="Screenshot of the Unit 7 quiz on digital citizenship, showing a score of 6 of 7. (click to zoom)">
+                    <img src="assets/img/a12-unit7.webp" width="979" height="2232" alt="" loading="eager">
+                  </button>
+                  <button class="photo-slider__arrow photo-slider__arrow--prev" type="button" aria-label="Previous photo">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                  </button>
+                  <button class="photo-slider__arrow photo-slider__arrow--next" type="button" aria-label="Next photo">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
                   </button>
                 </div>
+                <div class="photo-slider__meta">
+                  <span class="photo-slider__counter" aria-live="polite">1 / 1</span>
+                  <div class="photo-slider__dots" role="tablist" aria-label="Choose photo">
+                  <button class="photo-slider__dot is-active" type="button" role="tab" aria-selected="true" aria-label="Show photo 1 of 1"></button>
+                  </div>
+                </div>
+                <div class="photo-slider__thumbs">
+                  <button class="photo-slider__thumb is-active" type="button" aria-label="Select photo 1">
+                    <img src="assets/img/a12-unit7.webp" alt="" loading="lazy">
+                  </button>
+                </div>
+              </div>
           </div>
         </div>
         <nav class="act-pager" aria-label="Activity navigation">

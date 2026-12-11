@@ -143,6 +143,64 @@
     });
   }
 
+  /* ---------- single-photo activity slider ---------- */
+  doc.querySelectorAll('[data-slider]').forEach(function (slider) {
+    var slides = Array.prototype.slice.call(slider.querySelectorAll('.photo-slider__slide'));
+    var dots = Array.prototype.slice.call(slider.querySelectorAll('.photo-slider__dot'));
+    var thumbs = Array.prototype.slice.call(slider.querySelectorAll('.photo-slider__thumb'));
+    var counter = slider.querySelector('.photo-slider__counter');
+    var prevBtn = slider.querySelector('.photo-slider__arrow--prev');
+    var nextBtn = slider.querySelector('.photo-slider__arrow--next');
+    var total = slides.length;
+    if (!total) return;
+
+    var current = 0;
+    var showSlide = function (nextIndex) {
+      current = ((nextIndex % total) + total) % total;
+      slides.forEach(function (s, i) { s.classList.toggle('is-active', i === current); });
+      dots.forEach(function (d, i) {
+        var on = i === current;
+        d.classList.toggle('is-active', on);
+        d.setAttribute('aria-selected', String(on));
+      });
+      thumbs.forEach(function (t, i) { t.classList.toggle('is-active', i === current); });
+      if (counter) counter.textContent = (current + 1) + ' / ' + total;
+    };
+
+    if (total > 1) {
+      if (prevBtn) prevBtn.addEventListener('click', function () { showSlide(current - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { showSlide(current + 1); });
+
+      dots.forEach(function (d, i) {
+        d.addEventListener('click', function () { showSlide(i); });
+      });
+      thumbs.forEach(function (t, i) {
+        t.addEventListener('click', function () { showSlide(i); });
+      });
+
+      slider.addEventListener('keydown', function (e) {
+        if (dialog && dialog.open) return;
+        if (e.key === 'ArrowLeft') { e.preventDefault(); showSlide(current - 1); }
+        if (e.key === 'ArrowRight') { e.preventDefault(); showSlide(current + 1); }
+      });
+
+      var touchStartX = 0;
+      var stage = slider.querySelector('.photo-slider__stage');
+      if (stage) {
+        stage.addEventListener('touchstart', function (e) {
+          if (e.changedTouches && e.changedTouches[0]) touchStartX = e.changedTouches[0].clientX;
+        }, { passive: true });
+        stage.addEventListener('touchend', function (e) {
+          if (!e.changedTouches || !e.changedTouches[0]) return;
+          var dx = e.changedTouches[0].clientX - touchStartX;
+          if (Math.abs(dx) > 36) showSlide(current + (dx < 0 ? 1 : -1));
+        }, { passive: true });
+      }
+    }
+
+    showSlide(0);
+  });
+
   /* ---------- lazily embed the presentation deck ---------- */
   doc.querySelectorAll('[data-pdf]').forEach(function (btn) {
     btn.addEventListener('click', function () {
